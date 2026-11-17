@@ -1,144 +1,144 @@
 {
-"@context": "http://iiif.io/api/presentation/2/context.json",
-"@id": "https://anastasiapom.github.io/archive-document/manifest.json",
-"@type": "sc:Manifest",
-"label": "Архивный документ",
-"description": "Оцифрованный архивный документ",
-"sequences": [
-{
-"@type": "sc:Sequence",
-"canvases": [
-{
-"@id": "https://anastasiapom.github.io/archive-document/canvas/1",
-"@type": "sc:Canvas",
-"label": "Страница 1",
-"width": 3150,
-"height": 5167,
-"images": [
-{
-"@type": "oa:Annotation",
-"motivation": "sc:painting",
-"on": "https://anastasiapom.github.io/archive-document/canvas/1",
-"resource": {
-"@id": "https://anastasiapom.github.io/archive-document/images/page-01.jpg",
-"@type": "dctypes:Image",
-"format": "image/jpeg",
-"width": 3150,
-"height": 5167,
-"service": {
-"@context": "http://iiif.io/api/image/2/context.json",
-"@id": "https://anastasiapom.github.io/archive-document/images/page-01",
-"profile": "http://iiif.io/api/image/2/level2.json"
-}
-}
-}
-]
-},
-{
-"@id": "https://anastasiapom.github.io/archive-document/canvas/2",
-"@type": "sc:Canvas",
-"label": "Страница 2",
-"width": 3073,
-"height": 4911,
-"images": [
-{
-"@type": "oa:Annotation",
-"motivation": "sc:painting",
-"on": "https://anastasiapom.github.io/archive-document/canvas/2",
-"resource": {
-"@id": "https://anastasiapom.github.io/archive-document/images/page-02.jpg",
-"@type": "dctypes:Image",
-"format": "image/jpeg",
-"width": 3073,
-"height": 4911,
-"service": {
-"@context": "http://iiif.io/api/image/2/context.json",
-"@id": "https://anastasiapom.github.io/archive-document/images/page-02",
-"profile": "http://iiif.io/api/image/2/level2.json"
-}
-}
-}
-]
-},
-{
-"@id": "https://anastasiapom.github.io/archive-document/canvas/3",
-"@type": "sc:Canvas",
-"label": "Страница 3",
-"width": 3139,
-"height": 5149,
-"images": [
-{
-"@type": "oa:Annotation",
-"motivation": "sc:painting",
-"on": "https://anastasiapom.github.io/archive-document/canvas/3",
-"resource": {
-"@id": "https://anastasiapom.github.io/archive-document/images/page-03.jpg",
-"@type": "dctypes:Image",
-"format": "image/jpeg",
-"width": 3139,
-"height": 5149,
-"service": {
-"@context": "http://iiif.io/api/image/2/context.json",
-"@id": "https://anastasiapom.github.io/archive-document/images/page-03",
-"profile": "http://iiif.io/api/image/2/level2.json"
-}
-}
-}
-]
-},
-{
-"@id": "https://anastasiapom.github.io/archive-document/canvas/4",
-"@type": "sc:Canvas",
-"label": "Страница 4",
-"width": 3180,
-"height": 5323,
-"images": [
-{
-"@type": "oa:Annotation",
-"motivation": "sc:painting",
-"on": "https://anastasiapom.github.io/archive-document/canvas/4",
-"resource": {
-"@id": "https://anastasiapom.github.io/archive-document/images/page-04.jpg",
-"@type": "dctypes:Image",
-"format": "image/jpeg",
-"width": 3180,
-"height": 5323,
-"service": {
-"@context": "http://iiif.io/api/image/2/context.json",
-"@id": "https://anastasiapom.github.io/archive-document/images/page-04",
-"profile": "http://iiif.io/api/image/2/level2.json"
-}
-}
-}
-]
-},
-{
-"@id": "https://anastasiapom.github.io/archive-document/canvas/5",
-"@type": "sc:Canvas",
-"label": "Страница 5",
-"width": 3107,
-"height": 5308,
-"images": [
-{
-"@type": "oa:Annotation",
-"motivation": "sc:painting",
-"on": "https://anastasiapom.github.io/archive-document/canvas/5",
-"resource": {
-"@id": "https://anastasiapom.github.io/archive-document/images/page-05.jpg",
-"@type": "dctypes:Image",
-"format": "image/jpeg",
-"width": 3107,
-"height": 5308,
-"service": {
-"@context": "http://iiif.io/api/image/2/context.json",
-"@id": "https://anastasiapom.github.io/archive-document/images/page-05",
-"profile": "http://iiif.io/api/image/2/level2.json"
-}
-}
-}
-]
-}
-]
-}
-]
+  "@context": "http://iiif.io/api/presentation/2/context.json",
+  "@id": "https://anastasiapom.github.io/archive-document/manifest.json",
+  "@type": "sc:Manifest",
+  "label": "Архивный документ",
+  "description": "Оцифрованный архивный документ",
+  "sequences": [
+    {
+      "@type": "sc:Sequence",
+      "canvases": [
+        {
+          "@id": "https://anastasiapom.github.io/archive-document/canvas/1",
+          "@type": "sc:Canvas",
+          "label": "Страница 1",
+          "width": 3150,
+          "height": 5167,
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://anastasiapom.github.io/archive-document/canvas/1",
+              "resource": {
+                "@id": "https://anastasiapom.github.io/archive-document/page-01.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "width": 3150,
+                "height": 5167,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://anastasiapom.github.io/archive-document/page-01",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "@id": "https://anastasiapom.github.io/archive-document/canvas/2",
+          "@type": "sc:Canvas",
+          "label": "Страница 2",
+          "width": 3073,
+          "height": 4911,
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://anastasiapom.github.io/archive-document/canvas/2",
+              "resource": {
+                "@id": "https://anastasiapom.github.io/archive-document/page-02.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "width": 3073,
+                "height": 4911,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://anastasiapom.github.io/archive-document/page-02",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "@id": "https://anastasiapom.github.io/archive-document/canvas/3",
+          "@type": "sc:Canvas",
+          "label": "Страница 3",
+          "width": 3139,
+          "height": 5149,
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://anastasiapom.github.io/archive-document/canvas/3",
+              "resource": {
+                "@id": "https://anastasiapom.github.io/archive-document/page-03.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "width": 3139,
+                "height": 5149,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://anastasiapom.github.io/archive-document/page-03",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "@id": "https://anastasiapom.github.io/archive-document/canvas/4",
+          "@type": "sc:Canvas",
+          "label": "Страница 4",
+          "width": 3180,
+          "height": 5323,
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://anastasiapom.github.io/archive-document/canvas/4",
+              "resource": {
+                "@id": "https://anastasiapom.github.io/archive-document/page-04.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "width": 3180,
+                "height": 5323,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://anastasiapom.github.io/archive-document/page-04",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "@id": "https://anastasiapom.github.io/archive-document/canvas/5",
+          "@type": "sc:Canvas",
+          "label": "Страница 5",
+          "width": 3107,
+          "height": 5308,
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://anastasiapom.github.io/archive-document/canvas/5",
+              "resource": {
+                "@id": "https://anastasiapom.github.io/archive-document/page-05.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "width": 3107,
+                "height": 5308,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://anastasiapom.github.io/archive-document/page-05",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
