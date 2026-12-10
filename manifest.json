@@ -1,6 +1,6 @@
 {
   "@context": "http://iiif.io",
-  "@id": "https://github.io",
+  "@id": "https://ВАШ_ЛОГИН.github.io/ВАШ_РЕПОЗИТОРИЙ/manifest.json",
   "@type": "sc:Manifest",
   "label": "Докладная записка В. И. Пичеты о совещании по вопросу об архивах (1 марта 1921 г.)",
   "description": "Оцифрованный архивный документ на 5 листах (лл. 26–30)",
@@ -9,7 +9,7 @@
       "@type": "sc:Sequence",
       "canvases": [
         {
-          "@id": "https://github.io",
+          "@id": "https://ВАШ_ЛОГИН.github.io/ВАШ_РЕПОЗИТОРИЙ/canvas/p1",
           "@type": "sc:Canvas",
           "label": "Страница 1 (л. 26)",
           "width": 3150,
@@ -18,9 +18,9 @@
             {
               "@type": "oa:Annotation",
               "motivation": "sc:painting",
-              "on": "https://github.io",
+              "on": "https://ВАШ_ЛОГИН.github.io/ВАШ_РЕПОЗИТОРИЙ/canvas/p1",
               "resource": {
-                "@id": "https://github.io",
+                "@id": "https://ВАШ_ЛОГИН.github.io/ВАШ_РЕПОЗИТОРИЙ/images/page-01.jpg",
                 "@type": "dctypes:Image",
                 "format": "image/jpeg",
                 "width": 3150,
@@ -30,7 +30,7 @@
           ]
         },
         {
-          "@id": "https://github.io",
+          "@id": "https://ВАШ_ЛОГИН.github.io/ВАШ_РЕПОЗИТОРИЙ/canvas/p2",
           "@type": "sc:Canvas",
           "label": "Страница 2 (л. 27)",
           "width": 3073,
@@ -39,9 +39,9 @@
             {
               "@type": "oa:Annotation",
               "motivation": "sc:painting",
-              "on": "https://github.io",
+              "on": "https://ВАШ_ЛОГИН.github.io/ВАШ_РЕПОЗИТОРИЙ/canvas/p2",
               "resource": {
-                "@id": "https://github.io",
+                "@id": "https://ВАШ_ЛОГИН.github.io/ВАШ_РЕПОЗИТОРИЙ/images/page-02.jpg",
                 "@type": "dctypes:Image",
                 "format": "image/jpeg",
                 "width": 3073,
@@ -51,7 +51,7 @@
           ]
         },
         {
-          "@id": "https://github.io",
+          "@id": "https://ВАШ_ЛОГИН.github.io/ВАШ_РЕПОЗИТОРИЙ/canvas/p3",
           "@type": "sc:Canvas",
           "label": "Страница 3 (л. 28)",
           "width": 3139,
@@ -60,9 +60,9 @@
             {
               "@type": "oa:Annotation",
               "motivation": "sc:painting",
-              "on": "https://github.io",
+              "on": "https://ВАШ_ЛОГИН.github.io/ВАШ_РЕПОЗИТОРИЙ/canvas/p3",
               "resource": {
-                "@id": "https://github.io",
+                "@id": "https://ВАШ_ЛОГИН.github.io/ВАШ_РЕПОЗИТОРИЙ/images/page-03.jpg",
                 "@type": "dctypes:Image",
                 "format": "image/jpeg",
                 "width": 3139,
@@ -72,7 +72,7 @@
           ]
         },
         {
-          "@id": "https://github.io",
+          "@id": "https://ВАШ_ЛОГИН.github.io/ВАШ_РЕПОЗИТОРИЙ/canvas/p4",
           "@type": "sc:Canvas",
           "label": "Страница 4 (л. 29)",
           "width": 3180,
@@ -81,9 +81,9 @@
             {
               "@type": "oa:Annotation",
               "motivation": "sc:painting",
-              "on": "https://github.io",
+              "on": "https://ВАШ_ЛОГИН.github.io/ВАШ_РЕПОЗИТОРИЙ/canvas/p4",
               "resource": {
-                "@id": "https://github.io",
+                "@id": "https://ВАШ_ЛОГИН.github.io/ВАШ_РЕПОЗИТОРИЙ/images/page-04.jpg",
                 "@type": "dctypes:Image",
                 "format": "image/jpeg",
                 "width": 3180,
@@ -93,7 +93,7 @@
           ]
         },
         {
-          "@id": "https://github.io",
+          "@id": "https://ВАШ_ЛОГИН.github.io/ВАШ_РЕПОЗИТОРИЙ/canvas/p5",
           "@type": "sc:Canvas",
           "label": "Страница 5 (л. 30)",
           "width": 3107,
@@ -102,9 +102,9 @@
             {
               "@type": "oa:Annotation",
               "motivation": "sc:painting",
-              "on": "https://github.io",
+              "on": "https://ВАШ_ЛОГИН.github.io/ВАШ_РЕПОЗИТОРИЙ/canvas/p5",
               "resource": {
-                "@id": "https://github.io",
+                "@id": "https://ВАШ_ЛОГИН.github.io/ВАШ_РЕПОЗИТОРИЙ/images/page-05.jpg",
                 "@type": "dctypes:Image",
                 "format": "image/jpeg",
                 "width": 3107,
