@@ -1,43 +1,115 @@
 {
-  "@context": "http://iiif.io/api/presentation/3/context.json",
-  "id": "https://anastasiapom.github.io/archive-document/manifest.json",
-  "type": "Manifest",
-  "label": {
-    "ru": ["Архивный документ"]
-  },
-  "description": {
-    "ru": ["Оцифрованный архивный документ"]
-  },
-  "items": [
+  "@context": "http://iiif.io",
+  "@id": "https://github.io",
+  "@type": "sc:Manifest",
+  "label": "Докладная записка В. И. Пичеты о совещании по вопросу об архивах (1 марта 1921 г.)",
+  "description": "Оцифрованный архивный документ на 5 листах (лл. 26–30)",
+  "sequences": [
     {
-      "id": "https://anastasiapom.github.io/archive-document/canvas/1",
-      "type": "Canvas",
-      "height": 5167,
-      "width": 3150,
-      "items": [
+      "@type": "sc:Sequence",
+      "canvases": [
         {
-          "id": "https://anastasiapom.github.io/archive-document/annotation/page-1",
-          "type": "AnnotationPage",
-          "items": [
+          "@id": "https://github.io",
+          "@type": "sc:Canvas",
+          "label": "Страница 1 (л. 26)",
+          "width": 3150,
+          "height": 5167,
+          "images": [
             {
-              "id": "https://anastasiapom.github.io/archive-document/annotation/page-1/1",
-              "type": "Annotation",
-              "motivation": "painting",
-              "body": {
-                "id": "https://anastasiapom.github.io/archive-document/images/page-01.jpg",
-                "type": "Image",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://github.io",
+              "resource": {
+                "@id": "https://github.io",
+                "@type": "dctypes:Image",
                 "format": "image/jpeg",
-                "height": 5167,
                 "width": 3150,
-                "service": [
-                  {
-                    "id": "https://anastasiapom.github.io/archive-document/images/page-01",
-                    "type": "ImageService3",
-                    "profile": "level2"
-                  }
-                ]
-              },
-              "target": "https://anastasiapom.github.io/archive-document/canvas/1"
+                "height": 5167
+              }
+            }
+          ]
+        },
+        {
+          "@id": "https://github.io",
+          "@type": "sc:Canvas",
+          "label": "Страница 2 (л. 27)",
+          "width": 3073,
+          "height": 4911,
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://github.io",
+              "resource": {
+                "@id": "https://github.io",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "width": 3073,
+                "height": 4911
+              }
+            }
+          ]
+        },
+        {
+          "@id": "https://github.io",
+          "@type": "sc:Canvas",
+          "label": "Страница 3 (л. 28)",
+          "width": 3139,
+          "height": 5149,
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://github.io",
+              "resource": {
+                "@id": "https://github.io",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "width": 3139,
+                "height": 5149
+              }
+            }
+          ]
+        },
+        {
+          "@id": "https://github.io",
+          "@type": "sc:Canvas",
+          "label": "Страница 4 (л. 29)",
+          "width": 3180,
+          "height": 5323,
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://github.io",
+              "resource": {
+                "@id": "https://github.io",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "width": 3180,
+                "height": 5323
+              }
+            }
+          ]
+        },
+        {
+          "@id": "https://github.io",
+          "@type": "sc:Canvas",
+          "label": "Страница 5 (л. 30)",
+          "width": 3107,
+          "height": 5308,
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://github.io",
+              "resource": {
+                "@id": "https://github.io",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "width": 3107,
+                "height": 5308
+              }
             }
           ]
         }
