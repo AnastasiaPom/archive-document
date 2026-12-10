@@ -25,7 +25,7 @@
               "@type": "oa:Annotation",
               "motivation": "sc:painting",
               "resource": {
-                "@id": "https://anastasiapom.github.io/archive-document/images/page-01.jpg",
+                "@id": "https://anastasiapom.github.io/archive-document/page-01.jpg",
                 "@type": "dctypes:Image",
                 "format": "image/jpeg",
                 "width": 3150,
@@ -46,7 +46,7 @@
               "@type": "oa:Annotation",
               "motivation": "sc:painting",
               "resource": {
-                "@id": "https://anastasiapom.github.io/archive-document/images/page-02.jpg",
+                "@id": "https://anastasiapom.github.io/archive-document/page-02.jpg",
                 "@type": "dctypes:Image",
                 "format": "image/jpeg",
                 "width": 3073,
@@ -67,7 +67,7 @@
               "@type": "oa:Annotation",
               "motivation": "sc:painting",
               "resource": {
-                "@id": "https://anastasiapom.github.io/archive-document/images/page-03.jpg",
+                "@id": "https://anastasiapom.github.io/archive-document/page-03.jpg",
                 "@type": "dctypes:Image",
                 "format": "image/jpeg",
                 "width": 3139,
@@ -88,7 +88,7 @@
               "@type": "oa:Annotation",
               "motivation": "sc:painting",
               "resource": {
-                "@id": "https://anastasiapom.github.io/archive-document/images/page-04.jpg",
+                "@id": "https://anastasiapom.github.io/archive-document/page-04.jpg",
                 "@type": "dctypes:Image",
                 "format": "image/jpeg",
                 "width": 3180,
@@ -109,7 +109,7 @@
               "@type": "oa:Annotation",
               "motivation": "sc:painting",
               "resource": {
-                "@id": "https://anastasiapom.github.io/archive-document/images/page-05.jpg",
+                "@id": "https://anastasiapom.github.io/archive-document/page-05.jpg",
                 "@type": "dctypes:Image",
                 "format": "image/jpeg",
                 "width": 3107,
